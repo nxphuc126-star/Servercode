@@ -7,8 +7,8 @@ local InsertService: InsertService = game:GetService("InsertService")
 local HttpService: HttpService = game:GetService("HttpService")
 
 local NightZSettings = {
-    Logo = "rbxassetid://93076575693709",
-    Glow = "rbxassetid://127417757716538",
+    Logo = "rbxassetid://105718600327931",
+    Glow = "rbxassetid://105718600327931",
     Topo = "rbxassetid://131358528667987",
     DevicePath = "NightZ/Device.json",
     Size = Vector2.new(960, 660),
